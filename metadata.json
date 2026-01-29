@@ -1,0 +1,7 @@
+{
+  "name": "UrbanGlide 城市滑行者",
+  "description": "重新定義您的城市通勤體驗。極致輕量、超長續航，UrbanGlide 旗艦電動滑板車讓您優雅穿梭城市，再也不受塞車與停車之苦。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
